@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CHROMA | Color Harmony Studio</title>
+    <meta name="description" content="Interactive color harmony tool">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="brand">CHROMA</div>
+
+        <div class="language-switch">
+            <button id="lang-bg">BG</button>
+            <button id="lang-en">EN</button>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="intro">
+            <h1>CHROMA</h1>
+            <p class="subtitle">Color Harmony Studio</p>
+            <p id="intro-text">
+                Открий хармонията на цветовете.
+            </p>
+        </section>
+
+        <section class="studio">
+
+            <div class="wheel-panel">
+
+                <svg id="color-wheel"
+                     viewBox="0 0 360 360"
+                     aria-label="Интерактивно цветно колело">
+                </svg>
+
+                <p id="selected-color"></p>
+
+            </div>
+
+            <div class="controls-panel">
+
+                <label for="harmony" id="harmony-label">
+                    Цветова хармония
+                </label>
+
+                <select id="harmony">
+                    <option value="monochromatic">Monochromatic</option>
+                    <option value="analogous">Analogous</option>
+                    <option value="complementary" selected>Complementary</option>
+                    <option value="split">Split Complementary</option>
+                    <option value="triadic">Triadic</option>
+                    <option value="tetradic">Tetradic</option>
+                    <option value="square">Square</option>
+                    <option value="double-split">Double Split Complementary</option>
+                    <option value="warm">Warm Harmony</option>
+                    <option value="cool">Cool Harmony</option>
+                </select>
+
+                <div class="control">
+                    <label for="saturation" id="saturation-label">
+                        Наситеност
+                    </label>
+
+                    <span id="saturation-value">85%</span>
+
+                    <input type="range"
+                           id="saturation"
+                           min="0"
+                           max="100"
+                           value="85">
+                </div>
+
+                <div class="control">
+                    <label for="lightness" id="lightness-label">
+                        Светлота
+                    </label>
+
+                    <span id="lightness-value">50%</span>
+
+                    <input type="range"
+                           id="lightness"
+                           min="5"
+                           max="95"
+                           value="50">
+                </div>
+
+                <button id="reset-btn">
+                    Нулиране
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="palette-section">
+
+            <h2 id="palette-title">Твоята цветова палитра</h2>
+
+            <div id="palette"></div>
+
+            <div class="palette-actions">
+
+                <button id="copy-btn">
+                    Копирай цветовете
+                </button>
+
+                <button id="download-btn">
+                    Запази като PNG
+                </button>
+
+                <button id="random-btn">
+                    Случайна палитра
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="information">
+            <h2 id="info-title">За цветовата хармония</h2>
+            <p id="harmony-description"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CHROMA — Color Harmony Studio</p>
+    </footer>
+
+</body>
+</html>
